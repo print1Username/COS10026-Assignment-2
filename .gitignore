@@ -1,0 +1,19 @@
+# Visual Studio Code workspace settings
+.vscode/
+*.code-workspace
+
+# JetBrains IDE project settings
+.idea/
+*.iml
+
+# Assignment documents
+*.[Pp][Dd][Ff]
+*.[Dd][Oo][Cc]
+*.[Dd][Oo][Cc][Xx]
+*.[Dd][Oo][Cc][Mm]
+*.[Dd][Oo][Tt]
+*.[Dd][Oo][Tt][Xx]
+*.[Dd][Oo][Tt][Mm]
+
+# Temporary Microsoft Office lock files
+~$*
